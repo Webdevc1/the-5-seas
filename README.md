@@ -23,6 +23,7 @@ Every project in `C:\The_5_Seas`, with a timeline of what was built in what orde
 | Claude usage meter | [claude-usage-meter](https://github.com/Webdevc1/claude-usage-meter) | A desktop widget showing Claude limits and reset times |
 | Quick Launcher | [quick-launcher](https://github.com/Webdevc1/quick-launcher) | One-click scripts: stream setup, coding setup |
 | Taskbar icons | [taskbar-icons](https://github.com/Webdevc1/taskbar-icons) | Icons and pinnable shortcuts for the desktop apps |
+| Terminal Dive | [terminal-dive](https://github.com/Webdevc1/terminal-dive) | Alcom swims through a cave in the terminal while npm, pip and git downloads run |
 
 ## Timeline
 
@@ -45,5 +46,6 @@ Times are IST.
 | 20 Dec, ~13:20–13:47 | Melvi: advice from what you're doing, on the same Ollama model as Alcom |
 | 21 Dec, 06:04–06:10 | Alcom climbs the screen edges and hangs from the top |
 | 21 Dec, 06:24 | Everything on GitHub with timelines |
+| 23 Dec, 19:00–20:35 | Terminal Dive: from a sketch to running real downloads, and on GitHub |
 
 Built with help from Claude.
